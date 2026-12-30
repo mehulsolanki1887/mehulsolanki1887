@@ -7,7 +7,7 @@
   <br/><br/>
   <strong>15+ years in IT</strong> &nbsp;•&nbsp; <strong>7+ years in Cloud &amp; DevOps</strong> &nbsp;•&nbsp; <strong>8+ years in Systems Administration</strong>
   <br/>
-  Ahmedabad, Gujarat, India
+  <!-- Ahmedabad, Gujarat, India -->
 </div>
 
 ---
