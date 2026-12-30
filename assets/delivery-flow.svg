@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081426"/><stop offset="1" stop-color="#101d35"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#34d399"/><stop offset=".52" stop-color="#22d3ee"/><stop offset="1" stop-color="#60a5fa"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#22d3ee" stop-opacity=".24"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#b7d4ff" stroke-opacity=".07"/></pattern>
+  
+</defs>
+
+<rect width="1200" height="390" rx="24" fill="url(#bg)"/><rect width="1200" height="390" rx="24" fill="url(#grid)"/>
+<text x="44" y="48" fill="#eef4ff" font-family="Arial,sans-serif" font-size="23" font-weight="700">CLOUD-NATIVE DELIVERY FLOW</text>
+<text x="44" y="76" fill="#91a8c7" font-family="Arial,sans-serif" font-size="14">From source control to secure, observable workloads</text>
+<rect x="45" y="135" width="190" height="115" rx="16" fill="#10233a" stroke="#3a5878" stroke-opacity=".8"/>
+<rect x="45" y="135" width="190" height="4" rx="2" fill="url(#accent)"/>
+<text x="63" y="167" fill="#34d399" font-family="Arial,sans-serif" font-size="12" font-weight="700">01</text>
+<text x="63" y="197" fill="#f1f6ff" font-family="Arial,sans-serif" font-size="17" font-weight="700">SOURCE</text>
+<text x="63" y="223" fill="#a9bbd3" font-family="Arial,sans-serif" font-size="12">GitHub • Azure Repos</text><rect x="285" y="135" width="190" height="115" rx="16" fill="#10233a" stroke="#3a5878" stroke-opacity=".8"/>
+<rect x="285" y="135" width="190" height="4" rx="2" fill="url(#accent)"/>
+<text x="303" y="167" fill="#34d399" font-family="Arial,sans-serif" font-size="12" font-weight="700">02</text>
+<text x="303" y="197" fill="#f1f6ff" font-family="Arial,sans-serif" font-size="17" font-weight="700">CI / CD</text>
+<text x="303" y="223" fill="#a9bbd3" font-family="Arial,sans-serif" font-size="12">Jenkins • Azure DevOps</text><rect x="525" y="135" width="190" height="115" rx="16" fill="#10233a" stroke="#3a5878" stroke-opacity=".8"/>
+<rect x="525" y="135" width="190" height="4" rx="2" fill="url(#accent)"/>
+<text x="543" y="167" fill="#34d399" font-family="Arial,sans-serif" font-size="12" font-weight="700">03</text>
+<text x="543" y="197" fill="#f1f6ff" font-family="Arial,sans-serif" font-size="17" font-weight="700">INFRASTRUCTURE</text>
+<text x="543" y="223" fill="#a9bbd3" font-family="Arial,sans-serif" font-size="12">Terraform • Ansible</text><rect x="765" y="135" width="190" height="115" rx="16" fill="#10233a" stroke="#3a5878" stroke-opacity=".8"/>
+<rect x="765" y="135" width="190" height="4" rx="2" fill="url(#accent)"/>
+<text x="783" y="167" fill="#34d399" font-family="Arial,sans-serif" font-size="12" font-weight="700">04</text>
+<text x="783" y="197" fill="#f1f6ff" font-family="Arial,sans-serif" font-size="17" font-weight="700">PLATFORM</text>
+<text x="783" y="223" fill="#a9bbd3" font-family="Arial,sans-serif" font-size="12">Docker • Kubernetes</text><rect x="1005" y="135" width="150" height="115" rx="16" fill="#10233a" stroke="#3a5878" stroke-opacity=".8"/>
+<rect x="1005" y="135" width="150" height="4" rx="2" fill="url(#accent)"/>
+<text x="1023" y="167" fill="#34d399" font-family="Arial,sans-serif" font-size="12" font-weight="700">05</text>
+<text x="1023" y="197" fill="#f1f6ff" font-family="Arial,sans-serif" font-size="17" font-weight="700">OPERATE</text>
+<text x="1023" y="223" fill="#a9bbd3" font-family="Arial,sans-serif" font-size="12">Monitor • Secure</text><path d="M240 192h35m-9 -7 9 7 -9 7" stroke="#34d399" stroke-width="2" fill="none"/><path d="M480 192h35m-9 -7 9 7 -9 7" stroke="#34d399" stroke-width="2" fill="none"/><path d="M720 192h35m-9 -7 9 7 -9 7" stroke="#34d399" stroke-width="2" fill="none"/><path d="M960 192h35m-9 -7 9 7 -9 7" stroke="#34d399" stroke-width="2" fill="none"/>
+<rect x="45" y="295" width="1110" height="54" rx="14" fill="#0b1a2d" stroke="#2b4666"/>
+<text x="68" y="328" fill="#9fb2ce" font-family="Arial,sans-serif" font-size="14">CROSS-CUTTING</text>
+<text x="230" y="328" fill="#dffdf2" font-family="Arial,sans-serif" font-size="14">DevSecOps</text>
+<text x="400" y="328" fill="#dffdf2" font-family="Arial,sans-serif" font-size="14">IAM &amp; Network Security</text>
+<text x="660" y="328" fill="#dffdf2" font-family="Arial,sans-serif" font-size="14">Observability</text>
+<text x="850" y="328" fill="#dffdf2" font-family="Arial,sans-serif" font-size="14">Backup &amp; Disaster Recovery</text>
+
+</svg>

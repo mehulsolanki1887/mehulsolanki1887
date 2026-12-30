@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081426"/><stop offset="1" stop-color="#101d35"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#34d399"/><stop offset=".52" stop-color="#22d3ee"/><stop offset="1" stop-color="#60a5fa"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#22d3ee" stop-opacity=".24"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#b7d4ff" stroke-opacity=".07"/></pattern>
+  
+</defs>
+
+<rect width="1200" height="190" rx="22" fill="url(#bg)"/><rect width="1200" height="190" rx="22" fill="url(#grid)"/>
+<text x="35" y="38" fill="#91a8c7" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">CORE ENGINEERING STACK</text>
+<rect x="35" y="65" width="210" height="90" rx="14" fill="#10233a" stroke="#34516f"/>
+<text x="50" y="94" fill="#34d399" font-family="Arial,sans-serif" font-size="12" font-weight="700">CLOUD</text>
+<text x="50" y="119" fill="#e5efff" font-family="Arial,sans-serif" font-size="12">AWS  •  AZURE  •  GCP  •  VMware</text><rect x="267" y="65" width="210" height="90" rx="14" fill="#10233a" stroke="#34516f"/>
+<text x="282" y="94" fill="#34d399" font-family="Arial,sans-serif" font-size="12" font-weight="700">AUTOMATION</text>
+<text x="282" y="119" fill="#e5efff" font-family="Arial,sans-serif" font-size="12">Terraform  •  Ansible  •  PowerShell</text><rect x="499" y="65" width="210" height="90" rx="14" fill="#10233a" stroke="#34516f"/>
+<text x="514" y="94" fill="#34d399" font-family="Arial,sans-serif" font-size="12" font-weight="700">DELIVERY</text>
+<text x="514" y="119" fill="#e5efff" font-family="Arial,sans-serif" font-size="12">Azure DevOps  •  Jenkins  •  GitHub Actions</text><rect x="731" y="65" width="210" height="90" rx="14" fill="#10233a" stroke="#34516f"/>
+<text x="746" y="94" fill="#34d399" font-family="Arial,sans-serif" font-size="12" font-weight="700">CONTAINERS</text>
+<text x="746" y="119" fill="#e5efff" font-family="Arial,sans-serif" font-size="12">Docker  •  Kubernetes  •  Helm  •  Argo CD</text><rect x="963" y="65" width="210" height="90" rx="14" fill="#10233a" stroke="#34516f"/>
+<text x="978" y="94" fill="#34d399" font-family="Arial,sans-serif" font-size="12" font-weight="700">OBSERVABILITY</text>
+<text x="978" y="119" fill="#e5efff" font-family="Arial,sans-serif" font-size="12">Prometheus  •  Grafana  •  Datadog</text>
+</svg>

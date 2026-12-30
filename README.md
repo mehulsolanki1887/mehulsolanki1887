@@ -1,132 +1,62 @@
-<!--
-  Mehul Solanki | DevOps & Cloud Engineer | Cloud Architect
-  AWS | Microsoft Azure | Google Cloud | Kubernetes | Terraform | CI/CD | DevSecOps
--->
-
 <div align="center">
-  <img src="./MehulSolankiDevOps.webp" width="190" alt="Mehul Solanki — DevOps and Cloud Engineer" />
-
-  <h1>Hi, I'm Mehul Solanki 👋</h1>
-  <h3>DevOps & Cloud Engineer | Cloud & Platform Engineering | Infrastructure Automation</h3>
-
-  <p>
-    <strong>15+ years in IT</strong> ·
-    <strong>7+ years in Cloud & DevOps</strong> ·
-    <strong>8+ years in Systems Administration</strong>
-  </p>
-
-  <p>
-    <a href="https://www.linkedin.com/in/mehulsolanki1887/">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
-    </a>
-    <a href="mailto:er.mehulsolanki1887@gmail.com">
-      <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Mehul" />
-    </a>
-    <a href="https://wa.me/message/72Y3GWVK3TUFM1">
-      <img src="https://img.shields.io/badge/WhatsApp-Message-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Contact on WhatsApp" />
-    </a>
-  </p>
-
-  <p>📍 Ahmedabad, Gujarat, India</p>
+  <img src="./assets/hero.svg" width="100%" alt="Mehul Solanki — DevOps and Cloud Engineer" />
+  <br/><br/>
+  <img src="./MehulSolankiDevOps.webp" width="190" alt="Mehul Solanki professional portrait" />
+  <br/><br/>
+  <a href="https://www.linkedin.com/in/mehulsolanki1887/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:er.mehulsolanki1887@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://wa.me/message/72Y3GWVK3TUFM1"><img src="https://img.shields.io/badge/WhatsApp-Connect-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
+  <br/><br/>
+  <strong>15+ years in IT</strong> &nbsp;•&nbsp; <strong>7+ years in Cloud &amp; DevOps</strong> &nbsp;•&nbsp; <strong>8+ years in Systems Administration</strong>
+  <br/>
+  Ahmedabad, Gujarat, India
 </div>
 
 ---
 
-<h2 align="center">👨‍💻 About Me</h2>
+<img src="./assets/about.svg" width="100%" alt="A little about Mehul Solanki"/>
 
-I am a **DevOps and Cloud Engineer** with more than **15 years of overall IT experience**, including 7+ years focused on Cloud and DevOps engineering and 8+ years in systems administration.
+I am **Mehul Solanki**, a DevOps and Cloud Engineer with more than **15 years of overall IT experience**, combining enterprise systems administration with cloud engineering, platform automation, and DevOps practices.
 
-I design, implement, automate, secure, and operate enterprise infrastructure across **Amazon Web Services (AWS), Microsoft Azure, and Google Cloud Platform (GCP)**. My experience spans cloud architecture, Infrastructure as Code, CI/CD, Kubernetes, configuration management, DevSecOps, monitoring, high availability, and disaster recovery.
+I design, implement, automate, secure, and operate infrastructure across **AWS, Microsoft Azure, and Google Cloud Platform (GCP)**. My experience spans cloud architecture, Infrastructure as Code, CI/CD, Kubernetes, configuration management, DevSecOps, monitoring, high availability, and disaster recovery.
 
-My background across both **Linux and Windows environments** helps me bridge traditional enterprise infrastructure with modern cloud-native platforms. I value practical automation, reliable systems, security by design, clear documentation, and continuous improvement.
+My background across both **Windows and Linux environments** helps me connect traditional enterprise infrastructure with modern cloud-native platforms. I value practical engineering, repeatable automation, clear documentation, operational reliability, and collaboration across development, QA, security, and infrastructure teams.
 
-> **My engineering focus:** Build reliable infrastructure, automate delivery, strengthen security, and make platforms easier to operate.
-
----
-
-<h2 align="center">🧰 Technology Stack</h2>
-
-### ☁️ Cloud & Virtualization
-<p>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure" />
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
-  <img src="https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white" alt="VMware" />
-  <img src="https://img.shields.io/badge/Hyper--V-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="Hyper-V" />
-</p>
-
-### ⚙️ DevOps, CI/CD & GitOps
-<p>
-  <img src="https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white" alt="Azure DevOps" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins" />
-  <img src="https://img.shields.io/badge/Argo_CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white" alt="Argo CD" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/TeamCity-000000?style=for-the-badge&logo=teamcity&logoColor=white" alt="TeamCity" />
-</p>
-
-### 🐳 Containers & Orchestration
-<p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
-  <img src="https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white" alt="Helm" />
-  <img src="https://img.shields.io/badge/AKS-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure Kubernetes Service" />
-  <img src="https://img.shields.io/badge/EKS-FF9900?style=for-the-badge&logo=amazoneks&logoColor=white" alt="Amazon EKS" />
-  <img src="https://img.shields.io/badge/GKE-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Kubernetes Engine" />
-</p>
-
-### 🏗️ Infrastructure as Code & Automation
-<p>
-  <img src="https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform" />
-  <img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" alt="Ansible" />
-  <img src="https://img.shields.io/badge/Puppet-FFAE1A?style=for-the-badge&logo=puppet&logoColor=black" alt="Puppet" />
-  <img src="https://img.shields.io/badge/Chef-F09820?style=for-the-badge&logo=chef&logoColor=white" alt="Chef" />
-  <img src="https://img.shields.io/badge/ARM_Templates-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="ARM Templates" />
-</p>
-
-### 🔐 DevSecOps, Security & Governance
-<p>
-  <img src="https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&logo=aqua&logoColor=white" alt="Trivy" />
-  <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white" alt="SonarQube" />
-  <img src="https://img.shields.io/badge/Gitleaks-222222?style=for-the-badge&logo=git&logoColor=white" alt="Gitleaks" />
-  <img src="https://img.shields.io/badge/OWASP_ZAP-00549E?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP ZAP" />
-  <img src="https://img.shields.io/badge/Microsoft_Sentinel-5E5E5E?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Sentinel" />
-</p>
-
-### 📈 Monitoring & Observability
-<p>
-  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" alt="Prometheus" />
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Grafana" />
-  <img src="https://img.shields.io/badge/Datadog-632CA6?style=for-the-badge&logo=datadog&logoColor=white" alt="Datadog" />
-  <img src="https://img.shields.io/badge/Azure_Monitor-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure Monitor" />
-  <img src="https://img.shields.io/badge/Loki-F5A800?style=for-the-badge&logo=grafana&logoColor=black" alt="Grafana Loki" />
-</p>
-
-### 💻 Operating Systems & Scripting
-<p>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows Server" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
-  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" />
-  <img src="https://img.shields.io/badge/YAML-CB171E?style=for-the-badge&logo=yaml&logoColor=white" alt="YAML" />
-</p>
+> **Engineering focus:** Build reliable infrastructure, automate delivery, strengthen security, and make platforms easier to operate.
 
 ---
 
-<h2 align="center">🏗️ What I Build & Engineer</h2>
+<img src="./assets/platform.svg" width="100%" alt="What I build and operate"/>
 
-- **Cloud platforms:** Secure, scalable, and highly available infrastructure across AWS, Azure, and GCP.
-- **CI/CD pipelines:** Automated build, test, security validation, release, and deployment workflows.
-- **Kubernetes platforms:** Container orchestration on Kubernetes, AKS, EKS, and GKE, including GitOps with Argo CD.
-- **Infrastructure automation:** Reusable Terraform modules and automated configuration management with Ansible.
-- **DevSecOps:** Security scanning, vulnerability checks, secrets detection, and governance integrated into delivery pipelines.
-- **Reliability engineering:** Monitoring, observability, backup, disaster recovery, high availability, and operational runbooks.
-- **Enterprise systems:** Windows and Linux administration, identity, networking, virtualization, and application hosting.
+<img src="./assets/delivery-flow.svg" width="100%" alt="Cloud-native delivery flow from source control to secure and observable workloads"/>
+
+### Core capabilities
+
+| Domain | Technologies and practices |
+|---|---|
+| Cloud & Virtualization | AWS, Microsoft Azure, GCP, VMware ESXi, Hyper-V |
+| Containers & Orchestration | Docker, Kubernetes, AKS, EKS, GKE, Helm, ACR, Harbor |
+| CI/CD & GitOps | Azure DevOps, GitHub Actions, Jenkins, TeamCity, Argo CD, AWS CodePipeline |
+| Infrastructure as Code | Terraform, ARM Templates, Ansible, Puppet, Chef |
+| DevSecOps | Gitleaks, SonarQube, Trivy, OWASP ZAP, SAST, DAST, SCA, SBOM |
+| Scripting & Automation | PowerShell, Bash, Shell Script, Python, YAML |
+| Operating Systems | Windows Server, RHEL, CentOS, Ubuntu, Linux |
+| Networking & Security | VNet, VPC, DNS, DHCP, VPN, NSG, WAF, IAM, Microsoft Entra |
+| Monitoring & Observability | Prometheus, Grafana, Datadog, Azure Monitor, Log Analytics, Loki, Microsoft Sentinel |
+| Databases & Messaging | MS SQL Server, PostgreSQL, MySQL, MongoDB, DynamoDB, Kafka, Azure Event Hubs, Service Bus |
+| Backup, HA & DR | Azure Backup, Veeam, RPO/RTO planning, load balancing, failover and recovery |
+
+### How I approach engineering
+
+- **Plan:** Understand architecture, availability, security, cost, and operational requirements.
+- **Automate:** Provision and configure infrastructure using Terraform and Ansible.
+- **Deliver:** Build repeatable CI/CD and GitOps workflows.
+- **Secure:** Integrate secrets management, code scanning, image scanning, and security controls.
+- **Observe:** Use metrics, logs, dashboards, alerts, and runbooks to improve reliability.
 
 ---
 
-<h2 align="center">🚀 Selected Projects & Impact</h2>
+<img src="./assets/projects.svg" width="100%" alt="Selected engineering projects"/>
 
 <table>
   <tr>
@@ -136,12 +66,12 @@ My background across both **Linux and Windows environments** helps me bridge tra
     </td>
     <td width="50%" valign="top">
       <h3>🌐 .NET Cloud Modernization</h3>
-      <p>Deployed and migrated <strong>50+ .NET applications</strong> using Azure infrastructure, Terraform, CI/CD automation, and Docker containerization.</p>
+      <p>Deployed and migrated <strong>50+ .NET applications</strong> across on-premises and cloud environments using Terraform, CI/CD automation, and Docker.</p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>☸️ GKE & GitOps Implementation</h3>
+      <h3>☸️ GKE &amp; GitOps Implementation</h3>
       <p>Implemented a three-tier application on GKE using Terraform, GitHub, Azure DevOps, Argo CD, Prometheus, and Grafana.</p>
     </td>
     <td width="50%" valign="top">
@@ -152,7 +82,7 @@ My background across both **Linux and Windows environments** helps me bridge tra
   <tr>
     <td width="50%" valign="top">
       <h3>🛡️ AWS Disaster Recovery</h3>
-      <p>Designed a three-tier AWS disaster recovery solution with target objectives of <strong>5-minute RPO</strong> and <strong>1-hour RTO</strong>.</p>
+      <p>Designed a three-tier AWS disaster recovery approach with target objectives of <strong>5-minute RPO</strong> and <strong>1-hour RTO</strong>.</p>
     </td>
     <td width="50%" valign="top">
       <h3>📦 TFS to Azure Repos</h3>
@@ -173,83 +103,54 @@ My background across both **Linux and Windows environments** helps me bridge tra
 
 ---
 
-<h2 align="center">💼 Professional Experience</h2>
+<img src="./assets/experience.svg" width="100%" alt="Professional experience"/>
 
 | Organization | Role | Period |
 |---|---|---|
-| Simform Software LLP | Lead DevOps & Cloud Engineer | Mar 2025 – Jul 2026 |
+| Simform Software LLP | Lead DevOps &amp; Cloud Engineer | Mar 2025 – Jul 2026 |
 | Catex India Software Services Pvt. Ltd. | DevOps Engineer | Aug 2021 – Feb 2025 |
 | Krish Compusoft Services Pvt. Ltd. | Sr. Cloud Engineer | Oct 2016 – Jul 2021 |
 | Patel Alloy Steel (P) Limited | IT Support Engineer | Jul 2015 – Oct 2016 |
 | Aeon Infosoft Pvt. Ltd. | Solution Engineer | Sep 2010 – May 2015 |
 
-My experience includes cloud engineering, systems administration, infrastructure migration, CI/CD, Kubernetes operations, enterprise networking, security, release management, disaster recovery, team collaboration, and technical documentation.
+My responsibilities have included cloud and server administration, CI/CD implementation, Kubernetes operations, infrastructure automation, release management, enterprise networking, security, disaster recovery, team collaboration, and technical documentation.
 
 ---
 
-<h2 align="center">🏅 Certifications</h2>
+<img src="./assets/toolkit.svg" width="100%" alt="Tools of the trade"/>
 
-| Certification | Issuer | Year |
-|---|---|---:|
-| Microsoft Azure Solutions Architect Expert (AZ-305) | Microsoft | 2026 |
-| Microsoft DevOps Engineer Expert (AZ-400) | Microsoft | 2026 |
-| Microsoft Azure Administrator Associate (AZ-104) | Microsoft | 2026 |
-| Microsoft Certified Network Associate (AZ-700) | Microsoft | 2026 |
-| Certified Kubernetes Administrator (CKA) | Linux Foundation | 2024 |
-| Red Hat Certified System Administrator (RHCSA) | Red Hat | 2024 |
-| Red Hat Certified Engineer (RHCE) | Red Hat | 2024 |
-| Microsoft Certified Trainer (MCT) | Microsoft | 2024 |
-| Google Professional Cloud Architect | Google | 2019 |
-| AWS Certified Solutions Architect – Associate | Amazon | 2018 |
-| Continuous Delivery & DevOps | Coursera | 2020 |
-| Microsoft Certified IT Professional (MCITP) | Microsoft | 2014 |
-| Microsoft Certified Technology Specialist (MCTS) | Microsoft | 2013 |
-| Claude 101, Claude Code 101, Introduction to Claude Cowork | Anthropic Education | 2026 |
+### Certifications
 
----
+- Microsoft Azure Solutions Architect Expert — AZ-305 (2026)
+- Microsoft DevOps Engineer Expert — AZ-400 (2026)
+- Microsoft Azure Administrator Associate — AZ-104 (2026)
+- Microsoft Certified Network Associate — AZ-700 (2026)
+- Certified Kubernetes Administrator (CKA) — Linux Foundation (2024)
+- Red Hat Certified System Administrator (RHCSA) (2024)
+- Red Hat Certified Engineer (RHCE) (2024)
+- Microsoft Certified Trainer (MCT) (2024)
+- Google Professional Cloud Architect (2019)
+- AWS Certified Solutions Architect – Associate (2018)
+- Continuous Delivery &amp; DevOps — Coursera (2020)
+- Microsoft Certified IT Professional (MCITP) (2014)
+- Microsoft Certified Technology Specialist (MCTS) (2013)
+- Claude 101, Claude Code 101, and Introduction to Claude Cowork — Anthropic Education (2026)
 
-<h2 align="center">🎓 Education</h2>
+### Education
 
 - **MBA — Digital Marketing**, Surendranagar University (2022–2024)
 - **Bachelor of Computer Applications (BCA)**, Saurashtra University (2016–2022)
-- **Jetking Certified Hardware & Networking Professional (JCHNP)**, Jetking Computer Hardware & Networking Institute (2007–2010)
+- **Jetking Certified Hardware &amp; Networking Professional (JCHNP)**, Jetking Computer Hardware &amp; Networking Institute (2007–2010)
 
 ---
 
-<h2 align="center">📊 GitHub</h2>
+<img src="./assets/connect.svg" width="100%" alt="Let's connect"/>
 
 <div align="center">
-  <a href="https://github.com/mehul-terraform">
-    <img src="https://github-readme-stats.vercel.app/api?username=mehul-terraform&show_icons=true&include_all_commits=true&hide_border=true" height="165" alt="Mehul's GitHub statistics" />
-  </a>
-  <a href="https://github.com/mehul-terraform">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehul-terraform&layout=compact&hide_border=true" height="165" alt="Most used languages on GitHub" />
-  </a>
-</div>
-
-<div align="center">
-  <a href="https://github.com/mehul-terraform">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=mehul-terraform&hide_border=true" alt="GitHub contribution streak" />
-  </a>
-</div>
-
----
-
-<h2 align="center">🤝 Let's Connect</h2>
-
-<div align="center">
-  <p>Open to connecting with professionals and teams working on Cloud, DevOps, Platform Engineering, Kubernetes, Infrastructure Automation, and Cloud Architecture.</p>
-
-  <a href="https://www.linkedin.com/in/mehulsolanki1887/">
-    <img src="https://img.shields.io/badge/LinkedIn-Mehul_Solanki-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" />
-  </a>
-  <a href="mailto:er.mehulsolanki1887@gmail.com">
-    <img src="https://img.shields.io/badge/Email-er.mehulsolanki1887%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Mehul" />
-  </a>
-  <a href="https://wa.me/message/72Y3GWVK3TUFM1">
-    <img src="https://img.shields.io/badge/WhatsApp-Connect-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp contact" />
-  </a>
-
+  <p>Interested in Cloud Architecture, DevOps transformation, Platform Engineering, Kubernetes, Infrastructure Automation, and Cloud Modernization.</p>
+  <a href="https://www.linkedin.com/in/mehulsolanki1887/"><img src="https://img.shields.io/badge/LinkedIn-Mehul_Solanki-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:er.mehulsolanki1887@gmail.com"><img src="https://img.shields.io/badge/Email-er.mehulsolanki1887%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://wa.me/message/72Y3GWVK3TUFM1"><img src="https://img.shields.io/badge/WhatsApp-Connect-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
   <br/><br/>
   <i>Building reliable infrastructure. Automating delivery. Enabling cloud transformation.</i>
 </div>
