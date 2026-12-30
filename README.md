@@ -1,8 +1,6 @@
 <div align="center">
   <img src="./assets/hero.svg" width="100%" alt="Mehul Solanki — DevOps and Cloud Engineer" />
   <br/><br/>
-  <img src="./MehulSolankiDevOps.webp" width="190" alt="Mehul Solanki professional portrait" />
-  <br/><br/>
   <a href="https://www.linkedin.com/in/mehulsolanki1887/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:er.mehulsolanki1887@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://wa.me/message/72Y3GWVK3TUFM1"><img src="https://img.shields.io/badge/WhatsApp-Connect-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
