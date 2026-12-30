@@ -30,19 +30,19 @@ My background across both **Windows and Linux environments** helps me connect tr
 
 ### Core capabilities
 
-| Domain                     | Technologies and practices                                                                |
-| -------------------------- | ----------------------------------------------------------------------------------------- |
-| Cloud & Virtualization     | AWS, Microsoft Azure, GCP, VMware ESXi, Hyper-V                                           |
-| Containers & Orchestration | Docker, Kubernetes, AKS, EKS, GKE, Helm, ACR, Harbor                                      |
-| CI/CD & GitOps             | Azure DevOps, GitHub Actions, Jenkins, TeamCity, Argo CD, AWS CodePipeline                |
-| Infrastructure as Code     | Terraform, ARM Templates, Ansible, Puppet, Chef                                           |
-| DevSecOps                  | Gitleaks, SonarQube, Trivy, OWASP ZAP, SAST, DAST, SCA, SBOM                              |
-| Scripting & Automation     | PowerShell, Bash, Shell Script, Python, YAML                                              |
-| Operating Systems          | Windows Server, RHEL, CentOS, Ubuntu, Linux                                               |
-| Networking & Security      | VNet, VPC, DNS, DHCP, VPN, NSG, WAF, IAM, Microsoft Entra                                 |
-| Monitoring & Observability | Prometheus, Grafana, Datadog, Azure Monitor, Log Analytics, Loki, Microsoft Sentinel      |
-| Databases & Messaging      | MS SQL Server, PostgreSQL, MySQL, MongoDB, DynamoDB, Kafka, Azure Event Hubs, Service Bus |
-| Backup, HA & DR            | Azure Backup, Veeam, RPO/RTO planning, load balancing, failover and recovery              |
+| Domain | Technologies and practices |
+|---|---|
+| Cloud & Virtualization | AWS, Microsoft Azure, GCP, VMware ESXi, Hyper-V |
+| Containers & Orchestration | Docker, Kubernetes, AKS, EKS, GKE, Helm, ACR, Harbor |
+| CI/CD & GitOps | Azure DevOps, GitHub Actions, Jenkins, TeamCity, Argo CD, AWS CodePipeline |
+| Infrastructure as Code | Terraform, ARM Templates, Ansible, Puppet, Chef |
+| DevSecOps | Gitleaks, SonarQube, Trivy, OWASP ZAP, SAST, DAST, SCA, SBOM |
+| Scripting & Automation | PowerShell, Bash, Shell Script, Python, YAML |
+| Operating Systems | Windows Server, RHEL, CentOS, Ubuntu, Linux |
+| Networking & Security | VNet, VPC, DNS, DHCP, VPN, NSG, WAF, IAM, Microsoft Entra |
+| Monitoring & Observability | Prometheus, Grafana, Datadog, Azure Monitor, Log Analytics, Loki, Microsoft Sentinel |
+| Databases & Messaging | MS SQL Server, PostgreSQL, MySQL, MongoDB, DynamoDB, Kafka, Azure Event Hubs, Service Bus |
+| Backup, HA & DR | Azure Backup, Veeam, RPO/RTO planning, load balancing, failover and recovery |
 
 ### How I approach engineering
 
@@ -103,13 +103,13 @@ My background across both **Windows and Linux environments** helps me connect tr
 
 <img src="./assets/experience.svg" width="100%" alt="Professional experience"/>
 
-| Organization                            | Role                             | Period              |
-| --------------------------------------- | -------------------------------- | ------------------- |
-| Simform Software LLP                    | Lead DevOps &amp; Cloud Engineer | Mar 2025 – Jul 2026 |
-| Catex India Software Services Pvt. Ltd. | DevOps Engineer                  | Aug 2021 – Feb 2025 |
-| Krish Compusoft Services Pvt. Ltd.      | Sr. Cloud Engineer               | Oct 2016 – Jul 2021 |
-| Patel Alloy Steel (P) Limited           | IT Support Engineer              | Jul 2015 – Oct 2016 |
-| Aeon Infosoft Pvt. Ltd.                 | Solution Engineer                | Sep 2010 – May 2015 |
+| Organization | Role | Period |
+|---|---|---|
+| Simform Software LLP | Lead DevOps &amp; Cloud Engineer | Mar 2025 – Jul 2026 |
+| Catex India Software Services Pvt. Ltd. | DevOps Engineer | Aug 2021 – Feb 2025 |
+| Krish Compusoft Services Pvt. Ltd. | Sr. Cloud Engineer | Oct 2016 – Jul 2021 |
+| Patel Alloy Steel (P) Limited | IT Support Engineer | Jul 2015 – Oct 2016 |
+| Aeon Infosoft Pvt. Ltd. | Solution Engineer | Sep 2010 – May 2015 |
 
 My responsibilities have included cloud and server administration, CI/CD implementation, Kubernetes operations, infrastructure automation, release management, enterprise networking, security, disaster recovery, team collaboration, and technical documentation.
 
