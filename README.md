@@ -4,8 +4,8 @@
   Linux | Windows Server | Infrastructure Automation | Site Reliability | Observability
 -->
 
-<!-- <div align="center">
-  <img src="./MehulSolankiDevOps.webp" width="190" alt="Mehul Solanki — DevOps and Cloud Engineer" /> -->
+<div align="center">
+  <img src="./MehulSolankiDevOps.webp" width="190" alt="Mehul Solanki — DevOps and Cloud Engineer" />
 
   # Mehul Solanki
 
